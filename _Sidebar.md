@@ -2,7 +2,7 @@
 
 ### [Home](Home)	
  
-# ROXcomposer Handbook	
+# Handbook	
 
  [Installation](Installation)
 
