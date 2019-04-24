@@ -69,10 +69,6 @@ For demonstration purposes we included a delay service with the only purpose to 
 set_pipeline p2 delay_service html_generator delay_service image_adder delay_service file_writer delay_service
 ```
 
-After posting a message to `p2` you should see a new window:
-
-![message tracking window](https://github.com/droxit/roxcomposer/blob/master/doc/images/track.png)
-
-there you will see a progressbar (based on the number of services passed) and detailed log output from the message trace log.
+After posting a message to `p2` you will see a progressbar (based on the number of services passed) and detailed log output from the message trace log.
 
 **This concludes our short demo. Have fun!**
