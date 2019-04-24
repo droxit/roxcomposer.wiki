@@ -4,8 +4,6 @@
  
 # ROXcomposer Handbook	
 
- [Handbook](Handbook)
-
  [Installation](Installation)
 
  [Implementation](Implementation)
