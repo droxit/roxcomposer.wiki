@@ -12,7 +12,7 @@ Welcome to the roxcomposer wiki!
 
 # How does roxcomposer work?
 
-If you don't have installed roxcomposer so far please read the [installation](installation.md) manual.
+If you don't have installed roxcomposer so far please read the [installation](Installation) manual.
 
 First of all we need to start up the `roxconnector` the API gateway we will use to control our services. So 
 please navigate to the root of the extracted demo package and execute `./start_server.sh`.
