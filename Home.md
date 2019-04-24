@@ -20,7 +20,7 @@ cd cli && ./roxcomposer-cli.py
 
 The cli contains three windows: a log window, a command history and a command line:
 
-![cli screenshot](images/cli.png)
+![cli screenshot](https://github.com/droxit/roxcomposer/blob/master/doc/images/cli.png)
 
 Use `start_service` to start our demo services: `html_generator`, `file_writer` and `image_adder`.
 
@@ -71,7 +71,7 @@ set_pipeline p2 delay_service html_generator delay_service image_adder delay_ser
 
 After posting a message to `p2` you should see a new window:
 
-![message tracking window](images/track.png)
+![message tracking window](https://github.com/droxit/roxcomposer/blob/master/doc/images/track.png)
 
 there you will see a progressbar (based on the number of services passed) and detailed log output from the message trace log.
 
