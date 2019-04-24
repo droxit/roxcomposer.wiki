@@ -77,7 +77,7 @@ the data directory is writable for the elasticsearch process e.g. by setting `ch
 
 Kibana is a visualization tool for Elasticsearch which can access the data stored allows the creation of dashboards.
 
-![ROXcomposer dashboard](images/dashboard.png)
+![ROXcomposer dashboard](https://github.com/droxit/roxcomposer/blob/master/doc/images/dashboard.png)
 
 Currently the following visualizations are included (top to bottom, left to right in the screenshot):
 
