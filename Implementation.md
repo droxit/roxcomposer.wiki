@@ -37,8 +37,8 @@ since it is invisible to the message initiator.
 
 dispatch will take a payload (possibly even the unchanged message that arrived) and send it off to the next service in the pipeline.The `do_stuff_with` function is a placeholder for an processing you might want to do with the incoming message.
 
-So how do we generate messages and define pipelines? If you want to generate your own messages read the [appendix](appendix.md) on the message format.
-Otherwise you can simply use the REST-API to interface with your services (see the this [chapter](rest.md)).
+So how do we generate messages and define pipelines? If you want to generate your own messages read the [appendix](Appendix) on the message format.
+Otherwise you can simply use the REST-API to interface with your services (see the this [chapter](REST-API)).
 
 ## Config handling
 
@@ -70,7 +70,7 @@ If the variable is not defined the service will try to load a file named `config
 
 ## Logging
 
-roxcomposer supports multiple logging implementations that can be injected into the service base class (see the [appendix](appendix.md) for more information).
+roxcomposer supports multiple logging implementations that can be injected into the service base class (see the [appendix](Appendix) for more information).
 
 The package provides a basic logger implementation which will be used out of the box and can be configured upon service invocation:
 
@@ -191,7 +191,7 @@ monitor.custom_metric(**custom)
 ### Reporting
 
 The basic monitoring class has a counterpart named `BasicReporting`. This class holds the functions to retrieve monitoring information on specific events. Either their whole monitoring history or only the last
-known status. See the API [documentation](rest.md) for details on accessing the reporting functionionality.
+known status. See the API [documentation](REST-API) for details on accessing the reporting functionionality.
 
 ## Threading
 
