@@ -1,5 +1,5 @@
 Welcome to the roxcomposer wiki! \
-Follow [the tutorial](https://github.com/droxit/ROXcomposer-gui/wiki#step-by-step-tutorial) to learn how to use the roxcomposer.
+Follow the [tutorial](https://github.com/droxit/ROXcomposer-gui/wiki#step-by-step-tutorial) to learn how to use the roxcomposer.
 
 # Introduction
 
