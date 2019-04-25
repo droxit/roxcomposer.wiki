@@ -10,6 +10,8 @@
 
  [REST API](REST-API)
 
+ [GUI](GUI)
+
  [Appendix](Appendix)
 
 # Other	
