@@ -137,8 +137,6 @@ The root path returns a short message that indicates that the server is running.
 - Method: `GET`
 - Parameters: none
 
-#### /roxcomposer_log_observer
-
 - Description: Create a log session for server logs.
 - Method: `PUT`
 - Parameters: none
