@@ -9,7 +9,7 @@ class MyService(base_service.BaseService):
     def __init__(self, args):
         super().__init__(args)
  
-    def on_message(self, msg, msg_id):
+    def on_message(self, msg, msg_id, parameters=None):
         new_msg = do_stuff_with(msg)
         self.dispatch(new_msg)
  
@@ -18,7 +18,7 @@ ms = MyService(args)
 ms.listen()
 ```
 
-The `msg` parameter is the message payload that was posted into the pipeline. The `msg_id` is a unique identifier for this particular message and is provided for logging purposes (explained later).
+The `msg` parameter is the message payload that was posted into the pipeline. The `msg_id` is a unique identifier for this particular message and is provided for logging purposes (explained later). `parameters` is optional and is used if you want to specify parameters that are specific to a pipeline (so that your service can have different behaviors depending on the context it is used in), see the [detailed explanation]().
 
 An example invocation for our service with arguments passed directly would look like this
 
@@ -62,7 +62,7 @@ The service will now try to parse the config file expecting JSON and will try to
 }
 ```
 
-The `service_key` lookup allows you to have central config files containing multiple services and other information. At the moment the service parameters need to nested at least one level down, meaning you can't leave
+The `service_key` lookup allows you to have central config files containing multiple services and other information. At the moment the service parameters need to be nested at least one level down, meaning you can't leave
 the `service_key` emtpy.
 
 The `config_file` parameter is optional. If left out the service will look for an environment variable named `DROXIT_ROXCOMPOSER_CONFIG`. If it is defined it is expected to contain a path to a valid configuration.
@@ -70,7 +70,7 @@ If the variable is not defined the service will try to load a file named `config
 
 ## Logging
 
-roxcomposer supports multiple logging implementations that can be injected into the service base class (see the [appendix](Appendix) for more information).
+The ROXcomposer supports multiple logging implementations that can be injected into the service base class (see the [appendix](Appendix) for more information).
 
 The package provides a basic logger implementation which will be used out of the box and can be configured upon service invocation:
 
@@ -95,7 +95,7 @@ logpath and level would be passed on to the basic logger. When left out the defa
 }
 ```
 
-If logpath is a directory path then should be created a file with the service name otherwise will be create a file, names logpath
+If logpath is a valid directory path a file in this directory will be created (`servicename.log`), otherwise the file's name will be the value of `logpath`.
 To overwrite the default values you might add default parameters for logging in the roxconnector plugin parameter configs:
 
 ```json
@@ -126,8 +126,10 @@ the resulting log messages would look like this (the time is given in UTC):
 
 ### Logging exceptions
 
-The BaseService class does not catch any exceptions raised by the logger. This is intentional - being unable to log leaves your infrastructure blind to any errors. If you don't want this behaviour you can always write
-your own logging class and catch any exceptions inside it.
+The BaseService class does not catch any exceptions raised by the logger. This is intentional - being unable to log leaves your infrastructure blind to any errors. 
+
+There is, however, a system logger that will log any Exceptions encountered in the ROXcomposer and its services.
+This logger is currently supported by the GUI but not by the CLI. You can also pull system logs via the REST API-endpoint [roxcomposer_log_observer](https://github.com/droxit/roxcomposer/wiki/REST-API#roxcomposer_log_observer).
 
 ## Monitoring
 
