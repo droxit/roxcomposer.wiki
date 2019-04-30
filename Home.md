@@ -87,3 +87,7 @@ set_pipeline p2 delay_service html_generator delay_service image_adder delay_ser
 After posting a message to `p2` you will see a progressbar (based on the number of services passed) and detailed log output from the message trace log.
 
 **This concludes our short demo. Have fun!**
+
+# How to Contribute
+
+If you want to contribute to the ROXcomposer or one of its associated projects (GUI, ROXconnector or service packages), see our [How to Contribute](How-to-Contribute) guidelines and please follow the [Code of Conduct](Code-of-Conduct) in your contributions.
