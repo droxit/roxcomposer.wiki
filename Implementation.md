@@ -18,7 +18,7 @@ ms = MyService(args)
 ms.listen()
 ```
 
-The `msg` parameter is the message payload that was posted into the pipeline. The `msg_id` is a unique identifier for this particular message and is provided for logging purposes (explained later). `parameters` is optional and is used if you want to specify parameters that are specific to a pipeline (so that your service can have different behaviors depending on the context it is used in), see the [detailed explanation]().
+The `msg` parameter is the message payload that was posted into the pipeline. The `msg_id` is a unique identifier for this particular message and is provided for logging purposes (explained later). `parameters` is optional and is used if you want to specify parameters that are specific to a pipeline (so that your service can have different behaviors depending on the context it is used in), see the [detailed explanation](https://github.com/droxit/ROXcomposer-gui/wiki/How-to-Build-a-Pipeline#pipeline-parameters).
 
 An example invocation for our service with arguments passed directly would look like this
 
