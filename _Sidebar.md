@@ -20,4 +20,6 @@
 
  [How to Contribute](How-to-Contribute)	
 
+ [Code of Conduct](Code-of-Conduct)
+
  [Other Documentation](Other-Documentation)
