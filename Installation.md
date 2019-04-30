@@ -1,7 +1,7 @@
 ## System prerequesites
 
 * a Linux/Unix based deployment environment
-* Python version >= 3.6 (https://www.pyhton.org)
+* Python version >= 3.6 (https://www.python.org)
 * pip3 (usually provided alongside Python on most distributions)
 * NodeJS >= 6.x (the NodeJS executable is expected to be called node. If this is not the case please make sure to create a symlink or bash alias to the real executable under that name)
 * npm (https://www.npmjs.org)
