@@ -6,4 +6,4 @@ Our [GUI project](https://github.com/droxit/ROXcomposer-gui) was started to faci
 * *Logging* and *Monitoring* is very easy if you use the GUI, you will be able to see system and service logs at a glance.
 * You can easily create different pipelines and then download your session to a file and conveniently restore old sessions.
 
-If you are interested in using the GUI, see [how to install](https://github.com/droxit/ROXcomposer-gui/wiki/Installation) it and follow [the tutorial](https://github.com/droxit/ROXcomposer-gui/wiki#step-by-step-tutorial).
+If you are interested in using the GUI, see [how to install](https://github.com/droxit/ROXcomposer-gui/wiki/Installation) it and follow [the tutorial](https://github.com/droxit/ROXcomposer-gui/wiki#step-by-step-tutorial) to learn how to use it.
