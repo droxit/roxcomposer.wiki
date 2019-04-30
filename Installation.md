@@ -16,9 +16,15 @@ The project contains a Makefile with targets for package building and deployment
 | `make demo-package`   | build a whole demo system with all interlocking parts into one archive in `build` |
 | `make deploy-demo`    | deploy the demo (build it if needed) to a directory. The script will prompt for the target location. During this step the ROXconnector package will be downloaded and if needed access credentials will be prompted for |
 
+If `make demo-package` fails to find ROXconnector or asks for an artifact repository, perform the following steps:
+
+ * Download or clone ROXconnector from https://github.com/droxit/roxconnector and change into the directory.
+ * Execute `npm pack` as described in [ROXconnector Installation](https://github.com/droxit/roxconnector/wiki/Installation) and move the resulting roxconnector*.tar into the ./build folder of ROXcomposer.
+ * Execute `make demo-package` again
+
 ## Setup
 
-To deploy a built demo archive you have to unpack it:
+To deploy a built demo archive manually without using `make deploy-demo` you have to unpack it:
 
 ```bash
 tar xpf roxcomposer-demo-0.4.0.tar.gz
