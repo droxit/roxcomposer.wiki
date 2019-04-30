@@ -1,9 +1,9 @@
-Welcome to the roxcomposer wiki! \
-Follow the [tutorial](https://github.com/droxit/ROXcomposer-gui/wiki#step-by-step-tutorial) to learn how to use the roxcomposer with the GUI.
+Welcome to the ROXcomposer wiki! \
+Follow the [**tutorial**](https://github.com/droxit/ROXcomposer-gui/wiki#step-by-step-tutorial) to learn how to use the ROXcomposer with the GUI.
 
 # Introduction
 
-*roxcomposer* is a software development framework for building microservice architectures. It consists of various interlocking parts:
+*ROXcomposer* is a software development framework for building microservice architectures. It consists of various interlocking parts:
 
 * a service communication and routing protocol based on Google protocol buffers
 * a service base class written in Python which allows easy implementation of Python services
@@ -11,7 +11,7 @@ Follow the [tutorial](https://github.com/droxit/ROXcomposer-gui/wiki#step-by-ste
 * a dockerized monitoring environment based on the Elasticstack (optional)
 
 
-# How does roxcomposer work?
+# How does ROXcomposer work?
 
 If you don't have installed roxcomposer so far please read the [installation](Installation) manual.
 
