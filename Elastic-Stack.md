@@ -1,6 +1,6 @@
 # Elasticstack integration
 
-In order to make it easier to get started with the ROXcomposer we inluded an Elasticstack pipeline as a docker compose setup which provides you with handy dashboards for monitoring the status
+In order to make it easier to get started with the ROXcomposer we included an Elasticstack pipeline as a docker compose setup which provides you with handy dashboards for monitoring the status
 of your microservices. The related files reside in the `elastic` folder.
 
 # Prerequesites
