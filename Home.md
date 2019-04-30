@@ -1,5 +1,4 @@
-Welcome to the ROXcomposer wiki! \
-Follow the [**tutorial**](https://github.com/droxit/ROXcomposer-gui/wiki#step-by-step-tutorial) to learn how to use the ROXcomposer with the GUI.
+Welcome to the ROXcomposer wiki! 
 
 # Introduction
 
@@ -10,18 +9,23 @@ Follow the [**tutorial**](https://github.com/droxit/ROXcomposer-gui/wiki#step-by
 * a Node.js control process that provides configurable REST endpoints for starting services, defining pipelines and injecting messages into a pipeline via HTTP
 * a dockerized monitoring environment based on the Elasticstack (optional)
 
+# ROXcomposer GUI Tutorial
+We provide a GUI for easier use of the ROXcomposer. \
+Follow the [**GUI tutorial**](https://github.com/droxit/ROXcomposer-gui/wiki#step-by-step-tutorial) to learn how to use the ROXcomposer with the GUI.
 
-# How does ROXcomposer work?
+# ROXcomposer CLI Tutorial
 
-If you don't have installed roxcomposer so far please read the [installation](Installation) manual.
+You can also use the ROXcomposer without the GUI, we provide a CLI that supports most of the API-endpoints of the composer. 
 
-First of all we need to start up the `roxconnector` the API gateway we will use to control our services. So 
+If you haven't installed the ROXcomposer yet please read the [installation](Installation) manual.
+
+First of all we need to start up the `ROXconnector`: the API gateway we will use to control our services. So 
 please navigate to the root of the extracted demo package and execute `./start_server.sh`.
 
 After the server has started, we need services. The roxcomposer-demo package contains a couple of services you can use 
 located at `cli/services`: 
 
-## Start the roxcomposer-CLI in the terminal:
+## Start the ROXcomposer-CLI in the terminal:
 
 ```bash
 cd cli && ./roxcomposer-cli.py
@@ -67,7 +71,7 @@ The following will happen: `html_generator` will create a simple HTML document f
 `image_adder` which will add an image to that document. `file_writer` will commit the document to a file. You should now find a file named `roxcomposer_demo.html` in
 the root of the demo folder.
 
-Gratulations you used your first ROXcomposer pipeline!
+Congratulations, you used your first ROXcomposer pipeline!
 
 ## Tracking message progress
 
