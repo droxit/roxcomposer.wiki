@@ -12,6 +12,8 @@
 
  [GUI](GUI)
 
+ [CLI](CLI)
+
  [Appendix](Appendix)
 
 # Other	
