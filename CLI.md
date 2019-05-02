@@ -14,6 +14,9 @@ located at `cli/services`:
 cd cli && ./roxcomposer-cli.py
 ```
 
+This will open an new terminal UI with two windows and a text input. The first window is for logging while the second is a command history.  
+`help` will provide you with a list of available commands. ***TODO. REFERENCE COMMANDS***
+
 ## Start the demo services
 
 The cli contains three windows: a log window, a command history and a command line:
@@ -79,7 +82,7 @@ Since writing curl requests can be quite cumbersome the roxcomposer package incl
 ./roxcomposer-cli.py
 ```
 
-This will open an new terminal ui with two windows and a text input. The first window is for logging while the second is a command history.  
+This will open an new terminal UI with two windows and a text input. The first window is for logging while the second is a command history.  
 `help` will provide you with a list of available commands. Most of them mimick the underlying REST API:
 
 #### start\_service
