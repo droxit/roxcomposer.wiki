@@ -15,7 +15,7 @@ cd cli && ./roxcomposer-cli.py
 ```
 
 This will open an new terminal UI with two windows and a text input. The first window is for logging while the second is a command history.  
-`help` will provide you with a list of available commands. [See below](CLI#available-cli-commands) for more information about the commands available in ROXcomposer-CLI.
+`help` will provide you with a list of available commands. [See below](#available-cli-commands) for more information about the commands available in ROXcomposer-CLI.
 
 ## Start the demo services
 
