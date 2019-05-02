@@ -74,16 +74,7 @@ After posting a message to `p2` you will see a progressbar (based on the number 
 
 
 
-### Using the roxcomposer-cli
-
-Since writing curl requests can be quite cumbersome the roxcomposer package includes a cli shell that streamlines the process.
-
-```bash
-./roxcomposer-cli.py
-```
-
-This will open an new terminal UI with two windows and a text input. The first window is for logging while the second is a command history.  
-`help` will provide you with a list of available commands. Most of them mimick the underlying REST API:
+## Available CLI commands
 
 #### start\_service
 
