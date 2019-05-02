@@ -15,7 +15,7 @@ Follow the [**GUI tutorial**](https://github.com/droxit/ROXcomposer-gui/wiki#ste
 
 # ROXcomposer CLI Tutorial
 
-You can also use the ROXcomposer without the GUI, we provide a CLI that supports most of the API-endpoints of the composer. 
+You can also use the ROXcomposer without the GUI, we provide a CLI that supports most of the API-endpoints of the composer. \
 Follow the [**CLI tutorial**](CLI) to learn how to use the ROXcomposer with the CLI.
 
 **This concludes our short demo. Have fun!**
