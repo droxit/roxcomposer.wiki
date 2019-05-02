@@ -19,7 +19,7 @@ The project contains a Makefile with targets for package building and deployment
 If `make demo-package` fails to find ROXconnector or asks for an artifact repository, perform the following steps:
 
  * Download or clone ROXconnector from https://github.com/droxit/roxconnector and change into the directory.
- * Execute `npm pack` as described in [ROXconnector Installation](https://github.com/droxit/roxconnector/wiki/Installation) and move the resulting roxconnector*.tar into the ./build folder of ROXcomposer.
+ * Execute `npm pack` and move the resulting roxconnector*.tar into the ./build folder of ROXcomposer.
  * Execute `make demo-package` again
 
 ## Setup
