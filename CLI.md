@@ -1,4 +1,4 @@
-You can also use the ROXcomposer without the GUI, we provide a CLI that supports most of the API-endpoints of the composer. 
+You can also use the ROXcomposer without the GUI, we provide a CLI that supports most of the API-endpoints of the ROXcomposer. 
 
 If you haven't installed the ROXcomposer yet please read the [installation](Installation) manual.
 
