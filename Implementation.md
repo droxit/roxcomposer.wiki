@@ -70,7 +70,7 @@ If the variable is not defined the service will try to load a file named `config
 
 ## Logging
 
-Logging is explained in its own [section](logging_monitoring.md)
+Logging is explained in its own [section](Logging.md)
 
 ## Threading
 
