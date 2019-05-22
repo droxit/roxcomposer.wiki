@@ -78,14 +78,6 @@ The root path returns a short message that indicates that the server is running.
 - Method: `GET`
 - Parameters: none
 
-#### /delete\_pipeline
-
-- Description: Delete a pipeline
-- Method: `DELETE`
-- Parameters:
-  - Required:
-    - `name`: the name of the pipeline
-
 #### /post\_to\_pipeline
 
 - Description: Send data into a pipeline. The response will contain a `message-id` which can be used to track the status of the message.
